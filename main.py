@@ -5,6 +5,9 @@ from flask import Flask, request, jsonify, render_template
 from flask_cors import CORS
 from google import genai
 import PyPDF2
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # CONFIG
 
@@ -16,7 +19,14 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 
 MODEL_ID = "gemini-2.5-flash"
-client = genai.Client(api_key="YOUR_GEMINI_API_KEY")
+
+
+API_KEY = os.getenv("GEMINI_API_KEY")
+
+if not API_KEY:
+    raise ValueError("GEMINI_API_KEY is missing")
+
+client = genai.Client(api_key=API_KEY)
 
 # 1. PDF PARSING
 
