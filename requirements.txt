@@ -1,5 +1,7 @@
 flask
+flask-cors
 PyPDF2
-google-generativeai
+google-genai      # Updated from google-generativeai
 python-dotenv
 gunicorn
+
