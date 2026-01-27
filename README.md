@@ -18,19 +18,20 @@ The platform provides an ATS compatibility score, executive summary, strengths, 
 ---
 
 ## 🛠 Tech Stack
-**Frontend**
+
+### Frontend
 - HTML5  
 - CSS3  
 - JavaScript  
 
-**Backend**
+### Backend
 - Python  
 - Flask  
 
-**AI / NLP**
+### AI / NLP
 - Google Gemini (google-genai SDK)
 
-**Other Tools**
+### Other Tools
 - PyPDF2 (PDF text extraction)
 - Flask-CORS
 - Gunicorn
@@ -54,20 +55,17 @@ The platform provides an ATS compatibility score, executive summary, strengths, 
 ---
 
 ## 📂 Project Structure
+```text
 SKY-ATS/
 ├── templates/
-│ └── index.html
+│   └── index.html
 ├── uploads/
 ├── main.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 
-
----
-
-## ▶️ Run Locally
-```bash
+▶️ Run Locally
 git clone https://github.com/Sivakumar4304/SKY-ATS.git
 cd SKY-ATS
 pip install -r requirements.txt
