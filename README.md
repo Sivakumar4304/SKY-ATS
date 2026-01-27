@@ -74,7 +74,9 @@ python main.py
 ```
 
 Create a .env file (local only):
+```bash
 GEMINI_API_KEY=your_api_key_here
+```
 
 📌 Future Enhancements
 
