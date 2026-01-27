@@ -66,10 +66,12 @@ SKY-ATS/
 └── README.md
 ```
 ▶️ Run Locally
+``` bash
 git clone https://github.com/Sivakumar4304/SKY-ATS.git
 cd SKY-ATS
 pip install -r requirements.txt
 python main.py
+```
 
 Create a .env file (local only):
 GEMINI_API_KEY=your_api_key_here
