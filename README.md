@@ -267,18 +267,6 @@ Deployment platform: Render.
 
 Production server: Gunicorn.
 
----
-
-## ⚠️ Current Limitations
-
-- Requires an active Gemini API connection.
-- Subject to API availability and usage limits.
-- OCR for scanned PDFs is not currently implemented.
-- AI-generated scores and recommendations may vary.
-- Analysis does not guarantee recruitment or interview selection.
-
----
-
 ## 🚀 Future Enhancements
 
 - OCR support for scanned resumes.
